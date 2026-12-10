@@ -1,0 +1,18 @@
+{
+  "title": "Panduan kategori produk",
+  "intro": "Gunakan kategori yang konsisten agar produk lebih mudah dicari dan laporan stok lebih jelas.",
+  "categories": [
+    {
+      "name": "Makanan",
+      "guidance": "Kelompokkan bahan pangan, makanan kemasan, dan camilan."
+    },
+    {
+      "name": "Minuman",
+      "guidance": "Pisahkan minuman kemasan maupun racikan agar mudah dipantau."
+    },
+    {
+      "name": "Perlengkapan",
+      "guidance": "Catat barang pendukung toko seperti kantong, alat tulis, dan kemasan."
+    }
+  ]
+}
